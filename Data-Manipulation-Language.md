@@ -1,4 +1,4 @@
-# Data-Manipulation-Language
+# Data-Manipulation-Language (DML)
 > DML is a computer programming language used to retrieve, manipulate, and update data in a relational database. Examples of DML statements include SELECT, INSERT, UPDATE, and DELETE. These statements allow users to query the database for specific information, add new data to the database, change existing data, and delete unwanted data. DML is typically used in conjunction with Data Definition Language (DDL) statements, which are used to create and modify the structure of a database, such as creating tables and establishing relationships between them.
 ### INSERT
 The INSERT statement is used to insert new data into a table in the database. It allows the user to specify the columns and values of the new data being inserted.
