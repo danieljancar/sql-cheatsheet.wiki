@@ -14,6 +14,7 @@
 
 <details>
   <summary>Data safety</summary>
+
 - [Data Security](https://github.com/Sigmale1000/SQL-Cheatsheet/wiki/Data-Security)
 - [Data Backup](https://github.com/Sigmale1000/SQL-Cheatsheet/wiki/Data-Backup)
 </details>
