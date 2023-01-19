@@ -1,1 +1,1 @@
-# UNDER CONSTRUCTION
+> Data security refers to the protection of digital information and systems from unauthorized access, use, disclosure, disruption, modification, or destruction. It encompasses a wide range of measures and technologies that are used to safeguard sensitive and confidential information.
