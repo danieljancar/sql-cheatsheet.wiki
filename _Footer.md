@@ -3,4 +3,6 @@
   <img src="https://contrib.rocks/image?repo=Sigmale1000/SQL-Cheatsheet" />
 </a>
 
-([Bach home](https://github.com/Sigmale1000/SQL-Cheatsheet/wiki))
+<br>
+
+([Back home](https://github.com/Sigmale1000/SQL-Cheatsheet/wiki))
