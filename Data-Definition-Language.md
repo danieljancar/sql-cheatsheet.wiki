@@ -1,4 +1,4 @@
-# Data Definition Language
+# Data Definition Language (DDL)
 > DDL is a subset of SQL (Structured Query Language) that is used to define the structure of a relational database. DDL statements are used to create, modify, and delete database objects such as tables, views, indexes, and constraints.
 ### CREATE
 The CREATE command is used to create a new table with specified columns and data types. The table name, column names, and data types must be defined within the command.
