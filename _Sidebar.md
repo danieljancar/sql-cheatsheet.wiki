@@ -1,5 +1,5 @@
 ## Table of Content
-* [SQL Cheatsheet](https://github.com/Sigmale1000/SQL-Cheatsheet)
+- [SQL Cheatsheet](https://github.com/Sigmale1000/SQL-Cheatsheet)
 - [About SQL](https://github.com/Sigmale1000/SQL-Cheatsheet/wiki/About-SQL)
 - [Data Definition Language](https://github.com/Sigmale1000/SQL-Cheatsheet/wiki/Data-Definition-Language)
 - [Data Manipulation Language](https://github.com/Sigmale1000/SQL-Cheatsheet/wiki/Data-Manipulation-Language)
