@@ -1,3 +1,4 @@
+![sql banner](https://github.com/Sigmale1000/SQL-Cheatsheet/blob/main/images/sql_banner1.jpeg?raw=true)
 Welcome to the SQL-Cheatsheet wiki!
 
 ## Table of Content
