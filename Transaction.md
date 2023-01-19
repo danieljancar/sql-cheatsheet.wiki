@@ -4,3 +4,21 @@
 - Consistency (Consistency): Before and after the transaction, the data is consistent, that is, free of contradictions and correct.
 - Isolation (Isolation): Changes are only stored and visible to other users when the transaction is complete. During the transaction, the affected data is locked for others.
 - Durability (Durability): The changes remain permanently stored in the database after the transaction.
+
+
+
+> This transaction will virtualy execute the commands and only execute them to the "real" database as soon as the TRY gets executed without errors. If the TRY fails it will go to the CATCH and ROLLBACK the transaction.
+```sql¨
+BEGIN TRANSACTION 
+
+    BEGIN TRY
+        UPDATE example set name = 'Max' where exampleId = 1 
+        DELETE from example where example = 7
+    END TRY 
+
+    BEGIN CATCH
+        ROLLBACK TRANSACTION
+    END CATCH
+
+COMMIT TRANSACTION
+```
