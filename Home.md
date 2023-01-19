@@ -1,4 +1,4 @@
-# Welcome to the SQL cheatsheet WIKI
+# SQL Cheatsheet
 
 
 # Table of Content
