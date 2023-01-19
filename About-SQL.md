@@ -15,4 +15,4 @@ SQL is the standard language and interface for:
 - Manipulating (DML)
 - Querying (DQL) relational databases.
 
-![language areas](images/language_areas.png)
+![SQL language model](https://github.com/Sigmale1000/SQL-Cheatsheet/blob/main/images/language_areas.png?raw=true)
