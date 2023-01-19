@@ -25,6 +25,8 @@
 - [ ] Add Functions with descripton
 - [ ] Add substatement INTERSECT in UNION statement
 - [ ] Add substatement EXCEPT in UNION statement
+- [ ] Add IDENTITY to Primary Key Chapter
+- [ ] ADD Try & Catch to Transaction Chapter 
 
 
 - [ ] Delete MERGE statement
