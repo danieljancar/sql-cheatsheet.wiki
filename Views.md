@@ -30,3 +30,7 @@ The DROP VIEW statement is used to delete a view. It allows the user to remove a
 ```sql
     DROP VIEW view_name;
 ```
+
+<br>
+
+([Back home](https://github.com/Sigmale1000/SQL-Cheatsheet/wiki))
