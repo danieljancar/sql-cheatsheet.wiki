@@ -6,7 +6,7 @@
 - If you wish to contribute to this project aswell, please create a new Issue [here](https://github.com/Sigmale1000/SQL-Cheatsheet/issues), with what you suggest or what mistake you have found. 
 <br>
 
-## Table of Content
+## 📝 Table of Content
 
 - [About SQL](https://github.com/Sigmale1000/SQL-Cheatsheet/wiki/About-SQL)
 
