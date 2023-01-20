@@ -9,7 +9,7 @@ The instructions are carried out according to the ACID principle:
 
 ### Transaction Code-example
 > This transaction will virtualy execute the commands and only execute them to the "real" database as soon as the TRY gets executed without errors. If the TRY fails it will go to the CATCH and ROLLBACK the transaction.
-```sql¨
+```sql
 BEGIN TRANSACTION 
 
     BEGIN TRY
