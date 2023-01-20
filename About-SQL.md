@@ -19,6 +19,8 @@ SQL is the standard language and interface for:
 
 ### Data Types
 
+![SQL data types](https://github.com/Sigmale1000/SQL-Cheatsheet/blob/main/images/data_types1.png?raw=true)
+
 <br>
 
 ([Back home](https://github.com/Sigmale1000/SQL-Cheatsheet/wiki))
