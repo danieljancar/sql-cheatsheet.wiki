@@ -39,3 +39,7 @@ Encryption is the process of converting plain text into an unreadable format to 
     ALTER COLUMN sensitive_column
     ADD ENCRYPTION (TYPE = Deterministic, ALGORITHM = 'AEAD_AES_256_CBC_HMAC_SHA_256');
 ```
+
+<br>
+
+([Back home](https://github.com/Sigmale1000/SQL-Cheatsheet/wiki))
