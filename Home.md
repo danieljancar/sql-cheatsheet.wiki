@@ -23,6 +23,6 @@
 - [Data Backup](https://github.com/Sigmale1000/SQL-Cheatsheet/wiki/Data-Backup)
 
 ### Other
-- [SQL for MacOS](https://github.com/Sigmale1000/SQL-Cheatsheet/wiki/Other)
+- [SQL for MacOS](https://github.com/Sigmale1000/SQL-Cheatsheet/wiki/SQL-for-MacOS)
 
 
