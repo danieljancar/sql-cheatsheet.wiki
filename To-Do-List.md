@@ -30,5 +30,6 @@
 
 
 - [ ] Delete MERGE statement
+- [ ] Add Data Control Language
 
 #### **Go back to the SQL cheatsheet [here](README.md).**
