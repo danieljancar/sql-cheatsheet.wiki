@@ -1,1 +1,1 @@
-> Here you'll find information, commands and tips about other things related to SQL
+> Description
